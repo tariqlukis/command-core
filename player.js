@@ -9,12 +9,12 @@ function fail(reason){
  statusText.textContent='Could not start Command Core. Check your connection and try a browser with WebGL 2 enabled.';
 }
 const loader=document.createElement('script');
-loader.src='Build/CommandCore.loader.js';
+loader.src='Build/CommandCore.loader.js?v=3CEE781691';
 loader.onerror=()=>fail('Unable to load Unity');
 loader.onload=()=>createUnityInstance(game,{
- dataUrl:'Build/CommandCore.data.unityweb',
- frameworkUrl:'Build/CommandCore.framework.js.unityweb',
- codeUrl:'Build/CommandCore.wasm.unityweb',
+ dataUrl:'Build/CommandCore.data.unityweb?v=3CEE781691',
+ frameworkUrl:'Build/CommandCore.framework.js.unityweb?v=3CEE781691',
+ codeUrl:'Build/CommandCore.wasm.unityweb?v=3CEE781691',
  streamingAssetsUrl:'StreamingAssets',
  companyName:'Tariq Lukis',productName:'Command Core',productVersion:'1.0',
  devicePixelRatio:Math.min(window.devicePixelRatio||1,1.5)
