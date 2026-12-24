@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Play Command Core · Tariq Lukis</title>
+<meta name="description" content="Program a robot in ten Unity puzzles by Tariq Lukis. Play on desktop or turn your phone sideways.">
+<meta property="og:image" content="https://tariqlukis.github.io/command-core/cover.jpg">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="tl.svg"></head>
+<body>
+<header><a href="/play/" class="brand"><b>TL</b> Tariq Lukis</a><a href="/play/">← Portfolio</a></header>
+<main>
+<div class="bar"><h1>Command Core</h1><button id="full" disabled>Full screen ↗</button></div>
+<div id="stage">
+<canvas id="game" width="1152" height="648" tabindex="0" aria-label="Command Core game. Use the on-screen buttons to program your robot."></canvas>
+<div id="loading"><span id="status" role="status">Loading Command Core…</span><progress max="1" value="0"></progress><button id="retry" hidden>Retry</button></div>
+</div>
+<div class="bar"><span class="label">Mouse or touch · 10 puzzles</span><span>On a phone, turn sideways to play.</span></div>
+<section><h3>How to play</h3><div>
+<p>Choose Start Game. Add moves and turns to the command queue, then press Run Program. Reach the green tile without hitting a red block or crossing a gap.</p>
+<p>Each level introduces a programming idea. Finish all five to unlock the challenges. A failed challenge clears your code or restores the original bugs.</p>
+<p>On a phone, tap Instructions for the full lesson and swipe to read long queues. Turn your phone upright to pause and see the portfolio link.</p>
+</div></section>
+</main>
+<footer>Built by Tariq Lukis <a href="https://github.com/tariqlukis/command-core#credits">Credits ↗</a></footer>
+<script src="player.js"></script>
+</body>
+</html>
